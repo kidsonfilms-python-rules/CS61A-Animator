@@ -19,10 +19,12 @@
           <label>Color <input name="color" type="color" value="#62c9ef"></label>
           <label>Size <input name="size" type="range" min="3" max="18" value="8"></label>
           <label>Orbit <input name="orbit" type="range" min="35" max="180" value="100"></label>
-          <label>Speed <input name="speed" type="range" min="-3" max="3" step="0.1" value="1"></label>
+          <label>Mass (Earths) <input name="mass" type="number" min="0.01" max="10000" step="any" value="1" required></label>
+          <label>Speed (km/s) <input name="speed" type="number" min="1" max="100" step="any" value="30" required></label>
           <button type="submit">Add planet</button>
         </form>
-        <div class="solar-actions"><button id="solar-pause" type="button">Pause</button> <button id="solar-reset" type="button">Reset</button></div>
+        <div class="solar-actions"><button id="solar-pause" type="button">Pause</button> <button id="solar-sort" type="button">Sort by orbit</button> <button id="solar-reset" type="button">Reset</button></div>
+        <p>Sort calculates circular orbits around a Sun-mass star from each planet’s mass and speed. Distances are scaled to fit; planet sizes are illustrative.</p>
         <ul id="solar-planets"></ul>
       </div>
     </div>
