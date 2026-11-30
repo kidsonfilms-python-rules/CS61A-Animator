@@ -24,13 +24,14 @@
           <button type="submit">Add planet</button>
         </form>
         <div class="solar-actions"><button id="solar-pause" type="button">Pause</button> <button id="solar-sort" type="button">Sort by orbit</button> <button id="solar-reset" type="button">Reset</button></div>
+        <p id="solar-status" role="status" aria-live="polite">Add planets, then select Sort by orbit to calculate their distances.</p>
         <p>Sort calculates circular orbits around a Sun-mass star from each planet’s mass and speed. Distances are scaled to fit; planet sizes are illustrative.</p>
         <ul id="solar-planets"></ul>
       </div>
     </div>
   </details>
   <script type="module">
-    import { main } from "./app.mjs";
+    import { main } from "./app.mjs?v=11c8d5f83a89";
     main();
   </script>
 </body>
